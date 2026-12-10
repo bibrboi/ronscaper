@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ronscaper</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>ronscaper</h1>
+    <div class="actions">
+      <button id="scrape" type="button" disabled>Scrape</button>
+      <button id="download" type="button" disabled>Download JSON</button>
+    </div>
+    <p id="status" role="status">Loading saved results…</p>
+    <pre id="results" tabindex="0" aria-label="Scraped JSON">Run a scrape to see results.</pre>
+  </main>
+</body>
+</html>
