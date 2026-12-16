@@ -1,6 +1,6 @@
 # ronscaper
 
-trying something different here. one click to scrape the tab you're on. Another to save the JSON. ronscaper keeps the latest run in Chrome so you can close the popup and come back to it.
+yooo trying something different here. one click to scrape the tab you're on. Another to save the JSON. ronscaper keeps the latest run in Chrome so you can close the popup and come back to it.
 
 Plain JavaScript. Manifest V3. No build step.
 
